@@ -1,0 +1,23 @@
+﻿
+@{
+    ViewData["Title"] = "enderecoentrega";
+}
+
+<h1>endereco de entrega</h1>
+
+
+<div class="text-center">
+
+    <form method="post" asp-action="enderecoentrega">
+        <label>numerocasa: </label>
+        <input type="number" name="numerocasa" />
+        <label>bairro: </label>
+        <input type="text" name="bairro" />
+        <button action="submit">Enviar</button>
+    </form>
+</div>
+
+
+<p>@ViewData["Message"]</p>
+
+

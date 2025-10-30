@@ -1,0 +1,23 @@
+﻿
+@{
+    ViewData["Title"] = "Cadastrar";
+}
+
+<h1>Cadastrar pessoa:</h1>
+
+<div class="text-center">
+
+    <form method="post" asp-action="Cadastrar">
+        <label>nome: </label>
+        <input type="text" name="nome" />
+        <label>sobrenome: </label>
+        <input type="text" name="sobrenome" />
+        <label>idade: </label>
+        <input type="number" name="idade" />
+        <label>cpf: </label>
+        <input type="number" name="cpf" />
+        <button action="submit">Enviar</button>
+    </form>
+</div>
+
+<p>@ViewData["Message"]</p>
